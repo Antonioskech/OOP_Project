@@ -1,0 +1,8 @@
+load "samples/tiny.pgm"
+add-filter missing.pgm blur
+add-filter tiny.pgm threshold 300
+add-filter tiny.pgm threshold 120
+show-filters tiny.pgm
+remove-filter tiny.pgm 9
+save tiny.pgm samples/manual_threshold
+quit

@@ -1,0 +1,11 @@
+build/
+out/
+*.exe
+*.o
+*.obj
+
+# Local portable tools downloaded for this workspace.
+tools/cache/
+
+# Generated visualized PDF pages.
+docs/pages/

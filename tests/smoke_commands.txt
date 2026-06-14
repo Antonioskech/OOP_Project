@@ -1,0 +1,9 @@
+load samples/tiny.pgm samples/tiny.ppm samples/tiny.pbm
+add-filter tiny.pgm normalize
+add-filter tiny.pgm sobel threshold 100
+add-filter tiny.ppm negative
+add-filter tiny.ppm blur
+add-filter tiny.pbm negative
+show-all-filters
+run-all
+quit
